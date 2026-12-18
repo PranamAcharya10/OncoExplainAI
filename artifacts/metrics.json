@@ -1,0 +1,110 @@
+{
+  "dataset": {
+    "total": 569,
+    "features": 30,
+    "malignant": 212,
+    "benign": 357,
+    "train": 398,
+    "validation": 85,
+    "test": 86
+  },
+  "selected_model": "Logistic regression",
+  "candidate_cv": [
+    {
+      "model": "Logistic regression",
+      "roc_auc": 0.9925563218390805,
+      "average_precision": 0.9916025711730743,
+      "recall": 0.9526436781609195,
+      "f1": 0.9756721581862312,
+      "roc_auc_std": 0.00635305812991355
+    },
+    {
+      "model": "Gradient boosting",
+      "roc_auc": 0.9866942528735632,
+      "average_precision": 0.9823073739153511,
+      "recall": 0.9048275862068966,
+      "f1": 0.911641800630696,
+      "roc_auc_std": 0.006141871394382059
+    },
+    {
+      "model": "Random forest",
+      "roc_auc": 0.9849011494252873,
+      "average_precision": 0.9814409796041359,
+      "recall": 0.9181609195402298,
+      "f1": 0.9197063190892593,
+      "roc_auc_std": 0.006748877174023407
+    }
+  ],
+  "threshold": 0.34,
+  "review_band": [
+    0.24000000000000002,
+    0.44000000000000006
+  ],
+  "validation": {
+    "roc_auc": 0.9964622641509434,
+    "average_precision": 0.9950657894736842,
+    "accuracy": 0.9882352941176471,
+    "precision": 1.0,
+    "sensitivity": 0.96875,
+    "specificity": 1.0,
+    "f1": 0.9841269841269841,
+    "brier": 0.03228115757742083,
+    "confusion_matrix": [
+      [
+        53,
+        0
+      ],
+      [
+        1,
+        31
+      ]
+    ]
+  },
+  "test": {
+    "roc_auc": 0.9988425925925927,
+    "average_precision": 0.9980764678030303,
+    "accuracy": 0.9883720930232558,
+    "precision": 0.9696969696969697,
+    "sensitivity": 1.0,
+    "specificity": 0.9814814814814815,
+    "f1": 0.9846153846153847,
+    "brier": 0.02512681990792418,
+    "confusion_matrix": [
+      [
+        53,
+        1
+      ],
+      [
+        0,
+        32
+      ]
+    ]
+  },
+  "test_default_threshold": {
+    "roc_auc": 0.9988425925925927,
+    "average_precision": 0.9980764678030303,
+    "accuracy": 0.9767441860465116,
+    "precision": 1.0,
+    "sensitivity": 0.9375,
+    "specificity": 1.0,
+    "f1": 0.967741935483871,
+    "brier": 0.02512681990792418,
+    "confusion_matrix": [
+      [
+        54,
+        0
+      ],
+      [
+        2,
+        30
+      ]
+    ]
+  },
+  "selective_test": {
+    "deferred": 7,
+    "coverage": 0.9186046511627907,
+    "covered_accuracy": 1.0
+  },
+  "seed": 42,
+  "sklearn_version": "1.8.0"
+}
